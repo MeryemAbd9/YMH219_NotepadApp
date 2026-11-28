@@ -38,8 +38,8 @@ Notları bilgisayarda kalıcı olarak saklayan bir Windows Forms not defteri uyg
 3. Notlar, programın çalıştığı klasördeki `notlar.json` dosyasında saklanır.
 
 ## Ekran Görüntüleri
-![Menü açık](screenshots/ekran1.png)
-![Menü kapalı](screenshots/ekran2.png)
+![Menü açık](Screenshots/ekran1.png)
+![Menü kapalı](Screenshots/ekran2.png)
 
 ## Bilinen Sınırlamalar
 - Kategoriler sabittir (Okul, Kişisel, Fikirler); yeni kategori eklenemez.
