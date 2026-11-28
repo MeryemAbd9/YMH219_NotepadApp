@@ -81,7 +81,11 @@ namespace YMH219_NotepadApp
             btnKaydet.Click += (s, e) => NotuKaydet();
             btnSil.Click += (s, e) => NotuSil();
             btnAktar.Click += (s, e) => TxtAktar();
-            btnGorevEkle.MouseDown += (s, e) => GorevEkle();   // basıldığı anda çalışsın
+            btnGorevEkle.MouseDown += (s, e) =>
+            {
+                btnGorevEkle.Focus();                // önce odağı al: Windows önerisi yazıyı kutuya teslim etsin
+                BeginInvoke(new Action(GorevEkle));  // sonra (bir an sonra) görevi ekle
+            };
             btnGorevSil.Click += (s, e) => GorevSil();
             txtGorev.KeyDown += (s, e) =>
             {
