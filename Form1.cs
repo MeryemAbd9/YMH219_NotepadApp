@@ -30,25 +30,25 @@ namespace YMH219_NotepadApp
         Panel pnlSag = new Panel();
         Panel pnlListe = new Panel();
         Panel pnlGorev = new Panel();
-        Button btnMenu = new Button();
+        Button btnMenu = new YuvarlakButon();
         TextBox txtAra = new TextBox();
-        Button btnTumu = new Button();
-        Button btnOkul = new Button();
-        Button btnKisisel = new Button();
-        Button btnFikirler = new Button();
+        Button btnTumu = new YuvarlakButon();
+        Button btnOkul = new YuvarlakButon();
+        Button btnKisisel = new YuvarlakButon();
+        Button btnFikirler = new YuvarlakButon();
         ListBox lstNotlar = new ListBox();
         TextBox txtBaslik = new TextBox();
         ComboBox cmbKategori = new ComboBox();
         TextBox txtIcerik = new TextBox();
         Label lblGorevDurum = new Label();
         TextBox txtGorev = new TextBox();
-        Button btnGorevEkle = new Button();
+        Button btnGorevEkle = new YuvarlakButon();
         ListBox lstGorevler = new ListBox();
-        Button btnGorevSil = new Button();
-        Button btnYeni = new Button();
-        Button btnKaydet = new Button();
-        Button btnAktar = new Button();
-        Button btnSil = new Button();
+        Button btnGorevSil = new YuvarlakButon();
+        Button btnYeni = new YuvarlakButon();
+        Button btnKaydet = new YuvarlakButon();
+        Button btnAktar = new YuvarlakButon();
+        Button btnSil = new YuvarlakButon();
         Label lblTarih = new Label();
 
         // ===== YAN MENÜ ANİMASYONU =====
@@ -615,7 +615,7 @@ namespace YMH219_NotepadApp
             btn.FlatAppearance.BorderSize = 0;
             btn.Cursor = Cursors.Hand;
             pnlSol.Controls.Add(btn);
-            Yuvarlat(btn, 18);
+            if (btn is YuvarlakButon yb) yb.KoseYaricapi = 18;   // kartların köşesi biraz daha yuvarlak
         }
 
         private void ButonStil(Button btn, string yazi, Color renk, Color yaziRengi, int x, int y, int genislik, Control ebeveyn)
@@ -629,7 +629,7 @@ namespace YMH219_NotepadApp
             btn.Font = new Font(yaziTipi, 10, FontStyle.Bold);
             btn.Cursor = Cursors.Hand;
             ebeveyn.Controls.Add(btn);
-            Yuvarlat(btn, 14);
+            
         }
 
         private void Yuvarlat(Control c, int r)
